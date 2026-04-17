@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color App Pro</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎨 Color Generator Pro</h1>
+    <p>Buat kombinasi warna gradient dengan mudah 🎨</p>
+</header>
+
+<main class="container">
+    <section class="card">
+        <h2><i class="fa-solid fa-palette"></i> Pilih Warna </h2>
+        <p class="sub-title">Gabungkan 2 warna untuk membuat gradient keren</p>
+
+        <div class="input-group">
+            <label for="color1">Pilih Warna 1</label>
+            <input type="color" id="color1" value="#000000">
+        </div>
+
+        <div class="input-group">
+            <label for="color2">Pilih Warna 2</label>
+            <input type="color" id="color2" value="#ffffff">
+        </div>
+
+        <h3 id="gradientText">#000000 → #ffffff</h3>
+
+        <div class="button-grid">
+            <button id="btnGradient" class="btn-primary">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Terapkan Gradient
+            </button>
+
+            <button id="btnCopy" class="btn-secondary">
+                <i class="fa-solid fa-copy"></i> Copy Kode
+            </button>
+
+            <button id="btnSave" class="btn-secondary">
+                <i class="fa-solid fa-heart"></i> Simpan Favorit
+            </button>
+
+            <button id="btnDark" class="btn-toggle">
+                <i class="fa-solid fa-moon"></i> Dark Mode
+            </button>
+        </div>
+
+        <div class="favorites" id="favorites"></div>
+    </section>
+
+    <aside class="info">
+        💡 Tips: Klik warna favorit untuk menggunakannya kembali
+    </aside>
+</main>
+
+<footer>
+    © 2026 Color Generator | Dibuat oleh Isnaini
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
